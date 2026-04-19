@@ -1,0 +1,124 @@
+/* Estilos personalizados — Gestión Territorial */
+
+/* Tipografía base */
+body {
+    font-size: 0.92rem;
+}
+
+/* Navbar más compacta en mobile */
+.navbar-brand {
+    font-size: 1.1rem;
+}
+
+/* Cards sin esquinas muy redondeadas */
+.card {
+    border-radius: 8px;
+}
+
+/* Tablas más compactas */
+.table th {
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+/* Filas de tabla hover suave */
+.table-hover tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.05);
+}
+
+/* Badges más legibles */
+.badge {
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+/* Alertas con borde izquierdo de color */
+.alert {
+    border-left: 4px solid;
+}
+.alert-success { border-left-color: #198754; }
+.alert-danger  { border-left-color: #dc3545; }
+.alert-warning { border-left-color: #ffc107; }
+.alert-info    { border-left-color: #0dcaf0; }
+
+/* Encabezado de páginas */
+h4 {
+    font-weight: 600;
+    color: #1e3a5f;
+}
+
+/* Card headers con ícono */
+.card-header {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Formularios: labels más compactos */
+.form-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+    color: #495057;
+}
+
+/* Progres bars */
+.progress {
+    border-radius: 10px;
+}
+
+/* Scrollbar personalizado para contenedores con overflow */
+.card-body[style*="overflow"] {
+    scrollbar-width: thin;
+    scrollbar-color: #dee2e6 transparent;
+}
+
+/* Mobile: menos padding en container */
+@media (max-width: 576px) {
+    .container-fluid {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .card-body {
+        padding: 0.75rem;
+    }
+}
+
+/* Mapa Leaflet: z-index por debajo del navbar sticky */
+.leaflet-container {
+    z-index: 1;
+}
+
+/* Popup Leaflet más limpio */
+.leaflet-popup-content {
+    font-family: inherit;
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+/* Filas de tabla con color según estado */
+.table-danger td {
+    color: #721c24;
+}
+
+/* Paginación compacta */
+.pagination-sm .page-link {
+    font-size: 0.78rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* Input group icons */
+.input-group-text {
+    color: #6c757d;
+}
+
+/* Footer del card con acciones */
+.card-footer {
+    background-color: #f8f9fa;
+}
+
+/* Estrellas de nivel de apoyo */
+.bi-star-fill {
+    color: #ffc107;
+}
