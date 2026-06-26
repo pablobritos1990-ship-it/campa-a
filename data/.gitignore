@@ -1,0 +1,4 @@
+# Ignorar bases de datos SQLite (se generan con el instalador)
+*.db
+*.db-shm
+*.db-wal
